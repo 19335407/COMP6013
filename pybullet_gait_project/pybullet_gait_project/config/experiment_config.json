@@ -1,0 +1,28 @@
+{
+    "gravity_levels": [1.0, 0.38, 0.16, 0.05],
+    "duration": 10.0,
+    "num_trials": 3,
+    "gui": false,
+    "adaptation_strategies": {
+        "timing_adjustment": true,
+        "gain_scaling": true,
+        "step_length_reduction": true,
+        "stance_ratio_increase": true
+    },
+    "gait_parameters": {
+        "default_step_length": 0.4,
+        "default_step_height": 0.08,
+        "default_cadence": 1.2,
+        "default_stance_ratio": 0.6
+    },
+    "pd_gains": {
+        "default_kp": 100.0,
+        "default_kd": 10.0
+    },
+    "stability_thresholds": {
+        "min_com_height": 0.5,
+        "max_pitch_angle": 30,
+        "max_roll_angle": 30,
+        "max_foot_slip": 0.1
+    }
+}
